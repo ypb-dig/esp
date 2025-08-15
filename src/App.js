@@ -1,23 +1,27 @@
-import logo from './logo.svg';
-import './App.css';
+import Header from "./components/header";
+import Banner from "./components/banner";
+import EspEvolution from "./components/espEvolution";
+import RealMadrid from "./components/realMadrid";
+import EspAcademy from "./components/espAcademy";
+import WorldChallenge from "./components/worldChallenge";
+import EspSocial from "./components/espSocial";
+import Esp from "./components/esp";
+import Gallery from "./components/gallery";
+import Footer from "./components/footer";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div style={{ position: "relative" }}>
+      <Header />
+      <Banner />
+      <EspEvolution />
+      <RealMadrid />
+      <WorldChallenge />
+      <EspAcademy />
+      <Esp />
+      <EspSocial />
+      <Gallery />
+      <Footer />
     </div>
   );
 }
