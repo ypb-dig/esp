@@ -1,13 +1,13 @@
-import Header from "./components/header";
-import Banner from "./components/banner";
-import EspEvolution from "./components/espEvolution";
-import RealMadrid from "./components/realMadrid";
-import EspAcademy from "./components/espAcademy";
-import WorldChallenge from "./components/worldChallenge";
-import EspSocial from "./components/espSocial";
-import Esp from "./components/esp";
-import Gallery from "./components/gallery";
-import Footer from "./components/footer";
+import Header from "./components/layout/Header";
+import Banner from "./components/layout/Banner";
+import EspEvolution from "./components/layout/EspEvolution";
+import RealMadrid from "./components/layout/RealMadrid";
+import EspAcademy from "./components/layout/EspAcademy";
+import WorldChallenge from "./components/layout/WorldChallenge";
+import EspSocial from "./components/layout/EspSocial";
+import EspExperience from "./components/layout/EspExperience";
+import Gallery from "./components/layout/Gallery";
+import Footer from "./components/layout/Footer";
 
 function App() {
   return (
@@ -18,7 +18,7 @@ function App() {
       <RealMadrid />
       <WorldChallenge />
       <EspAcademy />
-      <Esp />
+      <EspExperience />
       <EspSocial />
       <Gallery />
       <Footer />

@@ -1,5 +1,7 @@
 import { createGlobalStyle } from "styled-components";
 
+import "./assets/images/fonts/GothamPro/gotham.css";
+
 export default createGlobalStyle`
     *{
         margin: 0;
@@ -11,7 +13,7 @@ export default createGlobalStyle`
     }
 
     ul, h1, span, p, label, a, textarea, input{
-       font-family: "GothamPro";
+       font-family: "GothamPro", sans-serif;
     }
 
     p{
